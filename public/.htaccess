@@ -1,0 +1,11 @@
+# Apache (XAMPP/WAMP): send /abc123 to redirect.php?c=abc123
+RewriteEngine On
+
+# Leave real files and folders (index.php, assets/...) alone
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+RewriteRule ^([A-Za-z0-9_-]{1,16})/?$ redirect.php?c=$1 [L,QSA]
+
+Options -Indexes
