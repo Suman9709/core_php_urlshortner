@@ -13,9 +13,9 @@ A full-stack URL shortening web application built with **core PHP (no framework)
 
 <!-- Add your screenshots to a /screenshots folder and update the paths below -->
 
-| Home | Dashboard |
-|------|-----------|
-| ![Home](screenshots/home.png) | ![Dashboard](screenshots/dashboard.png) |
+| Home | 
+|------|
+| ![Home](screenshots/home.png) |
 
 ---
 
